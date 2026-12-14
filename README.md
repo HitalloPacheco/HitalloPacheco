@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:7c3aed,100:a855f7&height=220&section=header&text=Hitallo%20Pacheco&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20React%20and%20TypeScript%20%C2%B7%20Full-stack&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Building+products+people+actually+use;React+%2B+TypeScript%2C+full-stack;Creator+of+Duelo+dos+Mitos;Open+to+international+remote+roles" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Building+products+people+actually+use;React+%2B+TypeScript%2C+full-stack;Creator+of+Duelo+dos+Mitos" alt="Typing SVG"/></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-HitalloPacheco.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://hitallopacheco.github.io/)
 [![itch.io](https://img.shields.io/badge/itch.io-Duelo%20dos%20Mitos-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://loomia.itch.io/duelo-dos-mitos)
@@ -18,7 +18,7 @@
 - ⚛️ Main stack: **React + TypeScript**, full-stack with a strong backend side
 - 🤖 I build with AI in my workflow — and ship AI-powered products of my own
 - 🎮 Creator of **[Duelo dos Mitos: Duel of Myths](https://loomia.itch.io/duelo-dos-mitos)**: 749 illustrated cards, 9 mythologies, 28-chapter story mode, zero microtransactions
-- 🌍 Teresópolis, Brazil · Advanced English · **Open to international remote opportunities**
+- 🌍 Teresópolis, Brazil · Advanced English
 - 🌱 Always building: apps, games, content pipelines, automation
 
 ## 🛠️ Tech stack
