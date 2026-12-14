@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:7c3aed,100:a855f7&height=220&section=header&text=Hitallo%20Pacheco&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20React%20%2526%20TypeScript%20%C2%B7%20Full-stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:7c3aed,100:a855f7&height=220&section=header&text=Hitallo%20Pacheco&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20React%20and%20TypeScript%20%C2%B7%20Full-stack&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Building+products+people+actually+use;React+%2B+TypeScript%2C+full-stack;Creator+of+Duelo+dos+Mitos;Open+to+international+remote+roles" alt="Typing SVG"/></a>
 
